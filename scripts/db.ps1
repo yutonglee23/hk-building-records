@@ -6,8 +6,10 @@ param(
     [string]$Action = 'status'
 )
 
-$bin  = if ($env:HKBR_PGBIN)  { $env:HKBR_PGBIN }  else { 'E:\projects\_tools\pgsql\bin' }
-$data = if ($env:HKBR_PGDATA) { $env:HKBR_PGDATA } else { 'E:\projects\_tools\pgdata' }
+# Default: a _tools folder next to the repository (..\_tools\pgsql, ..\_tools\pgdata).
+$tools = Join-Path (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent) '_tools'
+$bin  = if ($env:HKBR_PGBIN)  { $env:HKBR_PGBIN }  else { Join-Path $tools 'pgsql\bin' }
+$data = if ($env:HKBR_PGDATA) { $env:HKBR_PGDATA } else { Join-Path $tools 'pgdata' }
 $pgctl = Join-Path $bin 'pg_ctl.exe'
 
 switch ($Action) {

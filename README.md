@@ -52,7 +52,7 @@ uv run python -m hkbr evaluate samples/addresses.csv
 uv run pytest                        # 20 tests; the database tests need a built database
 ```
 
-On Windows without an installer, the server used here is the EnterpriseDB binaries zip (PostgreSQL 17.12) with the OSGeo PostGIS 3.7 bundle copied into it, initialised with `initdb` and listening on localhost only.
+On Windows without an installer, the server used here is the EnterpriseDB binaries zip (PostgreSQL 17.12) with the OSGeo PostGIS 3.7 bundle copied into it, initialised with `initdb` and listening on localhost only. `scripts\db.ps1` and `scripts\psql.ps1` look for it in a `_tools` folder next to the repository (`..\_tools\pgsql`, `..\_tools\pgdata`); set `HKBR_PGBIN` and `HKBR_PGDATA` to use another location.
 
 ## What the data showed, and what the code does about it
 
@@ -98,6 +98,10 @@ The thresholds were set on the 13 sample addresses only. They are a starting poi
 2. Add hazard layers (GEO slope catalogue, DSD flooding blackspots) and query them with `ST_DWithin`.
 3. Compare each month's snapshot with the last one to list what changed per building.
 4. Schedule the monthly run and give the tests their own database.
+
+## Data and licence
+
+The data comes from the Buildings Department, HKSAR Government, published on [DATA.GOV.HK](https://data.gov.hk/) under its [terms and conditions](https://data.gov.hk/en/terms-and-conditions). It is downloaded when you run the pipeline and is not stored in this repository, apart from the sample evaluation in `outputs/`. The code is under the MIT licence.
 
 ## How this was made
 
