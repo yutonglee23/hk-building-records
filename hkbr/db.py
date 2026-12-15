@@ -24,8 +24,13 @@ def load_env(path: Path = ROOT / ".env") -> None:
 
 
 def connect(**kwargs) -> psycopg.Connection:
-    """Connect with the PG* settings from .env (PGHOST, PGPORT, PGDATABASE, PGUSER, PGPASSWORD)."""
+    """Connect with the PG* settings from .env (PGHOST, PGPORT, PGDATABASE, PGUSER, PGPASSWORD).
+
+    The session time zone is UTC, so dates taken from download times match the
+    snapshot folder names (data/raw/<UTC date>) whatever the server's own zone.
+    """
     load_env()
+    kwargs.setdefault("options", "-c TimeZone=UTC")
     return psycopg.connect("", **kwargs)
 
 

@@ -1,18 +1,18 @@
 # Address-list evaluation
 
 Counts are orders/notices from the Buildings Department's open data, per building:
-- S24 closed: since 2024-05-01 (file downloaded 2026-12-14, 6,491 buildings)
-- S24 issued: since 2023-05-01 (file downloaded 2026-12-14, 6,171 buildings)
-- S26 closed: since 2024-05-01 (file downloaded 2026-12-14, 769 buildings)
-- S26 issued: since 2023-05-01 (file downloaded 2026-12-14, 1,397 buildings)
-- S26A closed: since start date not stated by the source (file downloaded 2026-12-14, 68 buildings)
-- S26A issued: since 2023-05-01 (file downloaded 2026-12-14, 84 buildings)
-- S28 closed: since 2024-05-01 (file downloaded 2026-12-14, 2,180 buildings)
-- S28 issued: since 2023-05-01 (file downloaded 2026-12-14, 1,489 buildings)
-- S30B closed: since 2024-05-01 (file downloaded 2026-12-14, 2,678 buildings)
-- S30B issued: since 2023-05-01 (file downloaded 2026-12-14, 2,444 buildings)
-- S30C closed: since 2024-05-01 (file downloaded 2026-12-14, 4,915 buildings)
-- S30C issued: since 2023-05-01 (file downloaded 2026-12-14, 3,352 buildings)
+- S24 closed: since 2024-05-01 (file downloaded 2026-12-15 UTC, 6,491 buildings)
+- S24 issued: since 2023-05-01 (file downloaded 2026-12-15 UTC, 6,171 buildings)
+- S26 closed: since 2024-05-01 (file downloaded 2026-12-15 UTC, 769 buildings)
+- S26 issued: since 2023-05-01 (file downloaded 2026-12-15 UTC, 1,397 buildings)
+- S26A closed: since start date not stated by the source (file downloaded 2026-12-15 UTC, 68 buildings)
+- S26A issued: since 2023-05-01 (file downloaded 2026-12-15 UTC, 84 buildings)
+- S28 closed: since 2024-05-01 (file downloaded 2026-12-15 UTC, 2,180 buildings)
+- S28 issued: since 2023-05-01 (file downloaded 2026-12-15 UTC, 1,489 buildings)
+- S30B closed: since 2024-05-01 (file downloaded 2026-12-15 UTC, 2,678 buildings)
+- S30B issued: since 2023-05-01 (file downloaded 2026-12-15 UTC, 2,444 buildings)
+- S30C closed: since 2024-05-01 (file downloaded 2026-12-15 UTC, 4,915 buildings)
+- S30C issued: since 2023-05-01 (file downloaded 2026-12-15 UTC, 3,352 buildings)
 
 Issued and closed counts start on different dates, so issued minus closed is not the number of outstanding orders.
 

@@ -56,7 +56,7 @@ On Windows without an installer, the server used here is the EnterpriseDB binari
 
 ## What the data showed, and what the code does about it
 
-| Found in the files (download of 15 Dec 2026) | Why it matters | What the code does |
+| Found in the files (downloaded 15 Dec 2026 UTC) | Why it matters | What the code does |
 |---|---|---|
 | Issued counts start on 1 May 2023, closed counts on 1 May 2024. 3,401 buildings show more s.24 orders closed than issued (Rondall Building: 2 issued, 3 closed). | Issued minus closed is not the number of outstanding orders; for those buildings it is negative. | No "outstanding" column. Every report states each count's start date. A test fails if such a column is added. |
 | The s.26A "closed" dataset's description gives no start date. | Its counts cannot be read against a period. | Shown as "start date not stated by the source", never given another dataset's date. A warning check reports it. |

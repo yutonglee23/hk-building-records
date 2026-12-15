@@ -156,7 +156,7 @@ def write_report(results: list[Result], windows: list[tuple], out_stem: Path) ->
     for key, order_type, status, start, fetched, rows, _title in windows:
         if order_type:
             since = start or "start date not stated by the source"
-            lines.append(f"- {order_type.upper()} {status}: since {since} (file downloaded {fetched}, {rows:,} buildings)")
+            lines.append(f"- {order_type.upper()} {status}: since {since} (file downloaded {fetched} UTC, {rows:,} buildings)")
     lines += ["", "Issued and closed counts start on different dates, so issued minus closed is not "
               "the number of outstanding orders.", "",
               "| Ref | Input | Result | Building (EN / TC) | Blocks | OP date | Age | Orders | Note |",
