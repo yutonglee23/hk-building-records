@@ -6,3 +6,4 @@ data/raw/
 outputs/*.csv
 .pytest_tmp/
 .pytest_cache/
+outputs/web/

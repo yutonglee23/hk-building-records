@@ -49,6 +49,7 @@ uv sync
 .\scripts\db.ps1 start               # local server (paths at the top of the script)
 uv run python -m hkbr all            # fetch, load, build, check
 uv run python -m hkbr evaluate samples/addresses.csv
+uv run python -m hkbr export-web          # JSON behind the interactive map (outputs/web/data.json)
 uv run pytest                        # 20 tests; the database tests need a built database
 ```
 
@@ -98,6 +99,10 @@ The thresholds were set on the 13 sample addresses only. They are a starting poi
 2. Add hazard layers (GEO slope catalogue, DSD flooding blackspots) and query them with `ST_DWithin`.
 3. Compare each month's snapshot with the last one to list what changed per building.
 4. Schedule the monthly run and give the tests their own database.
+
+## Interactive map
+
+An interactive version (orders and notices per 200 m hexagon, the review queue, the checks and the sample evaluation) is at [yutonglee.com/demos/hk-building-records](https://yutonglee.com/demos/hk-building-records/). Its data comes from `python -m hkbr export-web`; the page draws the HK1980 grid directly as SVG, with no map library.
 
 ## Data and licence
 

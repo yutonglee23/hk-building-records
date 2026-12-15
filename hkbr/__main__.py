@@ -5,6 +5,7 @@
   build      rebuild core.*, links, review queue and mart.* in one transaction
   check      run the data-quality checks (exit code 1 on any error)
   evaluate   evaluate an address list CSV, e.g. samples/addresses.csv
+  export-web write the data behind the web page to a JSON file
   all        fetch, load, build, check
 """
 
@@ -47,6 +48,9 @@ def main(argv: list[str]) -> int:
             print("usage: python -m hkbr evaluate <addresses.csv>")
             return 2
         evaluate_file(Path(argv[1]))
+    elif cmd == "export-web":
+        from .web_export import export_web
+        export_web(Path(argv[1]) if len(argv) > 1 else Path("outputs/web/data.json"))
     elif cmd == "all":
         from .checks import run_checks
         from .fetch import fetch_all
