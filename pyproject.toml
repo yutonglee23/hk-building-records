@@ -1,0 +1,14 @@
+[project]
+name = "hk-building-records"
+version = "0.1.0"
+description = "Hong Kong Buildings Department open records in PostGIS: load, link to buildings, check, evaluate an address list"
+requires-python = ">=3.11"
+dependencies = ["psycopg[binary]>=3.2"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = ["--basetemp=.pytest_tmp"]
